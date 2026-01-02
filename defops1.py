@@ -5,7 +5,8 @@ print("                        ")
 
 #ask the user the equipment they'd like to check mission readiness for
 equipment_type = input("Check mission readiness for Drone/Jet?: ").lower()
-
+while equipment_type not in ["drone", "jet"]:
+  equipment_type = input("Invalid option. Please choose either Drone or Jet: ").lower()
 #collect required input
 fuel = int (input("Amount of fuel available: "))
 ammo = int (input("Available ammo: "))
@@ -42,3 +43,4 @@ elif equipment_type == "jet":
 
 else:
   print("Invalid input. Select either Drone or Jet")
+
